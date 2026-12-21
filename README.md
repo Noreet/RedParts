@@ -1,4 +1,4 @@
-# RedParts / KedasGroup Storefront
+# RedParts Storefront
 
 | English | Deutsch | العربية |
 |---|---|---|
